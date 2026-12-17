@@ -1,0 +1,2 @@
+# taara
+An astrology app
