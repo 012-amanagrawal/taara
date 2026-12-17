@@ -56,7 +56,7 @@ export function seed(db) {
     const astroUser = db.prepare("INSERT INTO users (name, email, password_hash, role) VALUES (?,?,?, 'astrologer')")
       .run('Aarav Sharma', 'astrologer@taara.test', hashPassword('taara123'));
     insertAstro.run(Number(astroUser.lastInsertRowid), 'Aarav Sharma', 'Live astrologer (test account)', 'Sign in as astrologer@taara.test to answer chats from the astrologer dashboard.',
-      'Vedic,Tarot', 'Hindi,English', 5, 12, 4.5, 0, 0, 1, 0, 200);
+      'Vedic,Tarot', 'Hindi,English', 5, 10, 4.5, 0, 0, 1, 0, 200);
 
     // A demo customer with birth details and some wallet balance.
     const birth = { date: '1995-08-21', time: '07:45', place: 'Jaipur, India', cityId: 8, lat: 26.9124, lon: 75.7873, tz: 'Asia/Kolkata' };
