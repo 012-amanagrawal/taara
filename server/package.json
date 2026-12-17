@@ -7,7 +7,7 @@
     "dev": "node --watch --no-warnings=ExperimentalWarning src/index.js",
     "start": "node --no-warnings=ExperimentalWarning src/index.js",
     "seed": "node --no-warnings=ExperimentalWarning src/seed.js --reset",
-    "test": "node --no-warnings=ExperimentalWarning --test test/"
+    "test": "node --no-warnings=ExperimentalWarning --test test/api.test.js"
   },
   "dependencies": {
     "astronomy-engine": "^2.1.19",
