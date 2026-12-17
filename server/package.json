@@ -1,0 +1,17 @@
+{
+  "name": "@taara/server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --no-warnings=ExperimentalWarning src/index.js",
+    "start": "node --no-warnings=ExperimentalWarning src/index.js",
+    "seed": "node --no-warnings=ExperimentalWarning src/seed.js --reset",
+    "test": "node --no-warnings=ExperimentalWarning --test test/"
+  },
+  "dependencies": {
+    "astronomy-engine": "^2.1.19",
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
